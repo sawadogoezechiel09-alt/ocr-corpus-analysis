@@ -1,0 +1,15 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# OCR engine folders and generated environments
+kraken4.3.13.dev25/
+tesseract0.3.10/
+
+# Nested temporary output folders
+resultats_ameliores/.ipynb_checkpoints/
+resultats_ameliores/resultats_ameliores/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
